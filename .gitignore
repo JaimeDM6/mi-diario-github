@@ -1,2 +1,4 @@
 "*.tmp" 
 "borrador_temporal.txt" 
+"*.bak" 
+"capturas\" 
