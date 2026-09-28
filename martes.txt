@@ -1,2 +1,3 @@
 "Hoy seguimos con el curso de Git" 
 "Hoy hemos aprendido cosas nuevas" 
+"El martes aprendimos a hacer git log" 
