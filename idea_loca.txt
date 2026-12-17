@@ -1,3 +1,2 @@
 "Una idea super loca" 
-"Pero loca loca"
-"Muy muy loca"
+"Una idea muy loca"
